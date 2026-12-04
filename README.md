@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Olya Sedelnikova
+# Olga Sedelnikova
 
 🎓 **CMC MSU '28** 
 
