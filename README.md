@@ -18,8 +18,8 @@
 - **[Olympic Athletics Analysis](https://github.com/soeldyea/olympic-athletics-analysis)** — analysis of anthropometric data of Olympic athletes (EDA, visualization, Tableau dashboard)
 
 ## 📫 Contacts:
-- **Email:** sedelnikowaolia@yandex.ru
-- **Telegram:** [@soeldyea](https://t.me/soeldyea)
+- **Email:** sedelnikowaoy@my.msu.ru
+- **Telegram:** [@sedelnikova_o](https://t.me/sedelnikova_o)
 
 ## My CV:
 
